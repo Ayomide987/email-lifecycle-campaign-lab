@@ -1,0 +1,1 @@
+{"description":"Lab project: email lifecycle flows as executable state machines — welcome, cart, browse, post-purchase, win-back, sunset — with suppression, frequency capping and synthetic simulation.","engines":{"node":">=18"},"name":"email-lifecycle-campaign-lab","private":true,"scripts":{"start":"node src/server.js","test":"node test/run-tests.js"},"version":"1.0.0"}

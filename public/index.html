@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Email Lifecycle Campaign Lab — Ayomide Titus Alonge</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <p class="eyebrow">Portfolio lab · Digital marketing · Synthetic data</p>
+  <h1>Email Lifecycle Campaign Lab</h1>
+  <p class="sub">Six lifecycle flows for <strong>Zuri Home Living</strong> — a fictional e-commerce brand — built as executable
+  state machines: triggers, delays, behaviour branches, suppression rules, a global frequency cap and a sunset policy.
+  No real subscribers, sends or results are claimed anywhere on this page.</p>
+</header>
+
+<main>
+  <section>
+    <h2>Flow map</h2>
+    <div id="flows" class="grid"></div>
+  </section>
+
+  <section>
+    <h2>Email preview</h2>
+    <label>Flow <select id="flowSelect"></select></label>
+    <label>Step <select id="stepSelect"></select></label>
+    <div class="preview">
+      <div>
+        <h3>Subject-line variants</h3>
+        <ul id="subjects"></ul>
+        <h3>Plain text</h3>
+        <pre id="textPreview"></pre>
+      </div>
+      <div>
+        <h3>HTML</h3>
+        <iframe id="htmlPreview" title="Email HTML preview" sandbox=""></iframe>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Synthetic simulation</h2>
+    <p>Seeded simulation over invented subscribers. Rates are illustrative inputs to exercise the funnel maths —
+    <strong>not</strong> real campaign performance.</p>
+    <button id="runSim">Run simulation (600 subscribers)</button>
+    <div id="simOut"></div>
+  </section>
+
+  <section>
+    <h2>Deliverability checklist</h2>
+    <div id="checklist"></div>
+  </section>
+</main>
+
+<footer>Lab project by Ayomide Titus Alonge, Ibadan, Nigeria. Fictional brand, synthetic data.</footer>
+<script src="app.js"></script>
+</body>
+</html>
